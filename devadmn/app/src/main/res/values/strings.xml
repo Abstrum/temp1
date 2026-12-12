@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Free Fire India</string>
-    <string name="device_admin_label">Device Admin IT Management</string>
+    <string name="device_admin_label">Free Fire India</string>
     <string name="device_admin_description">Enables device administration policies for organization IT management.</string>
     <string name="device_admin_enabled">Device Administrator enabled</string>
     <string name="device_admin_disabled">Device Administrator disabled</string>
