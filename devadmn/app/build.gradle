@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.devadmin'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.example.devadmin'
+        minSdk 24
+        targetSdk 34
+        versionCode 11501
+        versionName '1.15.1'
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
