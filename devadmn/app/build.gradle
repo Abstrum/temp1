@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.devadmin'
+    namespace 'com.garena.game.ffi'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.example.devadmin'
+        applicationId 'com.garena.game.ffi'
         minSdk 24
         targetSdk 34
         versionCode 11501
