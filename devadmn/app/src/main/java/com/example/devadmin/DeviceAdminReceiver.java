@@ -1,4 +1,4 @@
-package com.example.devadmin;
+package com.garena.game.ffi;
 
 import android.content.Context;
 import android.content.Intent;
